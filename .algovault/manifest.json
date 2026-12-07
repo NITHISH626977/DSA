@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "lastUpdated": "2026-12-07T09:05:42.287Z",
+  "lastUpdated": "2026-12-07T09:08:44.316Z",
   "platforms": {
     "leetcode": {
       "submissions": {
@@ -2961,6 +2961,23 @@
               "runtime": "429 ms",
               "memory": "0B",
               "githubPath": "LeetCode/Database/Find Followers Count/"
+            }
+          }
+        },
+        "classes-with-at-least-5-students": {
+          "questionId": "596",
+          "title": "Classes With at Least 5 Students",
+          "titleSlug": "classes-with-at-least-5-students",
+          "difficulty": "Easy",
+          "tags": [
+            "Database"
+          ],
+          "solutions": {
+            "mysql": {
+              "syncedAt": 1796634524316,
+              "runtime": "290 ms",
+              "memory": "0B",
+              "githubPath": "LeetCode/Database/Classes With at Least 5 Students/"
             }
           }
         }
