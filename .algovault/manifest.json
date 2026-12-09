@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "lastUpdated": "2026-12-07T09:08:44.316Z",
+  "lastUpdated": "2026-12-09T04:11:48.824Z",
   "platforms": {
     "leetcode": {
       "submissions": {
@@ -2978,6 +2978,23 @@
               "runtime": "290 ms",
               "memory": "0B",
               "githubPath": "LeetCode/Database/Classes With at Least 5 Students/"
+            }
+          }
+        },
+        "employee-bonus": {
+          "questionId": "577",
+          "title": "Employee Bonus",
+          "titleSlug": "employee-bonus",
+          "difficulty": "Easy",
+          "tags": [
+            "Database"
+          ],
+          "solutions": {
+            "mysql": {
+              "syncedAt": 1796789508824,
+              "runtime": "757 ms",
+              "memory": "0B",
+              "githubPath": "LeetCode/Database/Employee Bonus/"
             }
           }
         }
