@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "lastUpdated": "2026-12-10T04:12:21.887Z",
+  "lastUpdated": "2026-12-10T04:17:03.302Z",
   "platforms": {
     "leetcode": {
       "submissions": {
@@ -3012,6 +3012,23 @@
               "runtime": "244 ms",
               "memory": "0B",
               "githubPath": "LeetCode/Database/Not Boring Movies/"
+            }
+          }
+        },
+        "number-of-unique-subjects-taught-by-each-teacher": {
+          "questionId": "2356",
+          "title": "Number of Unique Subjects Taught by Each Teacher",
+          "titleSlug": "number-of-unique-subjects-taught-by-each-teacher",
+          "difficulty": "Easy",
+          "tags": [
+            "Database"
+          ],
+          "solutions": {
+            "mysql": {
+              "syncedAt": 1796876223301,
+              "runtime": "525 ms",
+              "memory": "0B",
+              "githubPath": "LeetCode/Database/Number of Unique Subjects Taught by Each Teacher/"
             }
           }
         }
