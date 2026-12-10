@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "lastUpdated": "2026-12-10T04:12:07.852Z",
+  "lastUpdated": "2026-12-10T04:12:21.887Z",
   "platforms": {
     "leetcode": {
       "submissions": {
@@ -2999,7 +2999,7 @@
           }
         },
         "not-boring-movies": {
-          "questionId": "",
+          "questionId": "620",
           "title": "Not Boring Movies",
           "titleSlug": "not-boring-movies",
           "difficulty": "Easy",
@@ -3007,10 +3007,10 @@
             "Database"
           ],
           "solutions": {
-            "sql": {
-              "syncedAt": 1796875927852,
-              "runtime": "75 ms",
-              "memory": "N/A",
+            "mysql": {
+              "syncedAt": 1796875941887,
+              "runtime": "244 ms",
+              "memory": "0B",
               "githubPath": "LeetCode/Database/Not Boring Movies/"
             }
           }
