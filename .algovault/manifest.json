@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "lastUpdated": "2026-12-10T04:17:03.302Z",
+  "lastUpdated": "2026-12-10T04:25:08.043Z",
   "platforms": {
     "leetcode": {
       "submissions": {
@@ -3029,6 +3029,26 @@
               "runtime": "525 ms",
               "memory": "0B",
               "githubPath": "LeetCode/Database/Number of Unique Subjects Taught by Each Teacher/"
+            }
+          }
+        },
+        "minimum-size-subarray-sum": {
+          "questionId": "209",
+          "title": "Minimum Size Subarray Sum",
+          "titleSlug": "minimum-size-subarray-sum",
+          "difficulty": "Medium",
+          "tags": [
+            "Array",
+            "Binary Search",
+            "Sliding Window",
+            "Prefix Sum"
+          ],
+          "solutions": {
+            "java": {
+              "syncedAt": 1796876708042,
+              "runtime": "1 ms",
+              "memory": "68.4 MB",
+              "githubPath": "LeetCode/Array/Minimum Size Subarray Sum/"
             }
           }
         }
